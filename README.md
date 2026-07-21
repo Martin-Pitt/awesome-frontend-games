@@ -107,3 +107,4 @@ Websites that list other games out there, usually mostly low quality games thoug
 - https://iogames.space/
 - https://www.crazygames.com/c/io
 - http://html5games.com/
+- https://eovant.com/ — Free HTML5 browser game platform (sports, racing, arcade, puzzle, multiplayer)
