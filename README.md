@@ -19,6 +19,12 @@ They prove that using web technologies are stable and mature enough for professi
 	* Learn more at https://developers.google.com/web/updates/2019/05/desynchronized
 
 
+## Libraries and tools
+
+- [NixieFX](https://nixiefx.com/)
+	* Three.js particle editor with its own runtime, built for HTML5 web games
+
+
 ## Full Games
 
 Games where you can seriously spend a lot of time in and get immersed.
