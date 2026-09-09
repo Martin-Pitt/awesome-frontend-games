@@ -49,6 +49,11 @@ Games where you can seriously spend a lot of time in and get immersed.
 
 ## Notable
 
+
+- [Oppocity](https://play.oppocity.app/)
+	* Guess the antipode of five cities in 75 seconds
+	* HTML, CSS, JavaScript, WebGL / Three.js
+
 Small games that are well put together where you could still end up getting hours of fun out of.
 
 - [galax.io](https://galax.io/)
