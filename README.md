@@ -80,7 +80,7 @@ Little charming experiences that stood out.
 	* HTML, CSS, JavaScript, WebGL
 	* Little creatures that react to the user, really nicely polished and minimal
 
-
+- [Play Meowdoku](https://playmeowdoku.com) - Free browser cat logic puzzle (one cat per region; no shared row/column; no diagonal touch).
 
 ## How to get into frontend game dev
 
