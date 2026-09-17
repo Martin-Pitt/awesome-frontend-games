@@ -79,6 +79,7 @@ Little charming experiences that stood out.
 - [Moments of HAPPINESS](https://moments.epic.net/)
 	* HTML, CSS, JavaScript, WebGL
 	* Little creatures that react to the user, really nicely polished and minimal
+* - [Deck Games](https://deckgames.io) - Free browser card/solitaire suite: Klondike, FreeCell, Spider, TriPeaks, and more. No signup, no downloads.
 
 
 
